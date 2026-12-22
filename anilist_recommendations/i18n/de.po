@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Recommendations\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A day"
+msgstr "Einem Tag"
+
+msgid "A month"
+msgstr "Einem Monat"
+
+msgid "A week"
+msgstr "Einer Woche"
+
+msgid "AniList only"
+msgstr "Nur AniList"
+
+msgid "Ask again after"
+msgstr "Erneut fragen nach"
+
+msgid "Ask MangaBaka too"
+msgstr "Auch MangaBaka fragen"
+
+msgid "Connects to api.mangabaka.org for the series it can find there"
+msgstr "Verbindet sich mit api.mangabaka.org für die Serien, die es dort findet"
+
+msgid "Connects to graphql.anilist.co for the series matched on AniList"
+msgstr "Verbindet sich mit graphql.anilist.co für die auf AniList zugeordneten Serien"
+
+msgid "Covers"
+msgstr "Cover"
+
+msgid "Downloads covers from AniList's and MangaBaka's image servers (s4.anilist.co, cdn.mangabaka.dev) and keeps them on the server; with Covers: Loaded from the sites, your browser loads them from there instead"
+msgstr "Lädt Cover von den Bildservern von AniList und MangaBaka (s4.anilist.co, cdn.mangabaka.dev) und behält sie auf dem Server; mit Cover: Von den Websites geladen lädt dein Browser sie stattdessen von dort"
+
+msgid "Forget every saved recommendation and cover? They are asked for again when a series page opens."
+msgstr "Alle gespeicherten Empfehlungen und Cover vergessen? Sie werden beim Öffnen einer Serienseite erneut abgefragt."
+
+msgid "Forget saved recommendations and covers"
+msgstr "Gespeicherte Empfehlungen und Cover vergessen"
+
+msgid "From AniList readers' recommendations and MangaBaka's similar series."
+msgstr "Aus den Empfehlungen der AniList-Leser und den ähnlichen Serien von MangaBaka."
+
+msgid "From AniList readers' recommendations."
+msgstr "Aus den Empfehlungen der AniList-Leser."
+
+msgid "From MangaBaka's similar series."
+msgstr "Aus den ähnlichen Serien von MangaBaka."
+
+msgid "From what MangaBaka readers of this series also have in their libraries."
+msgstr "Aus dem, was MangaBaka-Leser dieser Serie noch in ihren Bibliotheken haben."
+
+msgid "How many"
+msgstr "Wie viele"
+
+msgid "If you liked this"
+msgstr "Wenn dir das gefallen hat"
+
+msgid "In each row."
+msgstr "In jeder Reihe."
+
+msgid "In your library"
+msgstr "In deiner Bibliothek"
+
+msgid "Loaded from the sites"
+msgstr "Von den Websites geladen"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "Manga"
+msgstr "Manga"
+
+msgid "MangaBaka"
+msgstr "MangaBaka"
+
+msgid "MangaBaka adds similar series to “If you liked this”, and a “Readers also like” row. It finds a series by its MangaBaka match, or its AniList or MyAnimeList id."
+msgstr "MangaBaka ergänzt „Wenn dir das gefallen hat“ um ähnliche Serien und fügt eine Reihe „Leser mögen auch“ hinzu. Es findet eine Serie über ihren MangaBaka-Treffer oder ihre AniList- oder MyAnimeList-ID."
+
+msgid "No cover"
+msgstr "Kein Cover"
+
+msgid "Nothing saved yet"
+msgstr "Noch nichts gespeichert"
+
+msgid "Readers also like"
+msgstr "Leser mögen auch"
+
+msgid "Recommendations"
+msgstr "Empfehlungen"
+
+msgid "Saved for {n} series"
+msgid_plural "Saved for {n} series"
+msgstr[0] "Gespeichert für {n} Serie"
+msgstr[1] "Gespeichert für {n} Serien"
+
+msgid "Saved on this server"
+msgstr "Auf diesem Server gespeichert"
+
+msgid "Saved: downloaded once and kept, so they show offline and your browser only talks to MangaVibe. Loaded from the sites: no disk space, but your browser asks AniList and MangaBaka for every cover."
+msgstr "Gespeichert: einmal heruntergeladen und behalten, sie erscheinen also offline und dein Browser spricht nur mit MangaVibe. Von den Websites geladen: kein Speicherplatz, aber dein Browser fragt AniList und MangaBaka nach jedem Cover."
+
+msgid "Until then a series shows the recommendations it got last time."
+msgstr "Bis dahin zeigt eine Serie die Empfehlungen vom letzten Mal."
+
+msgid "Up to 10"
+msgstr "Bis zu 10"
+
+msgid "Up to 15"
+msgstr "Bis zu 15"
+
+msgid "Up to 25"
+msgstr "Bis zu 25"
+
+msgid "Up to 5"
+msgstr "Bis zu 5"
+
+msgid "Want to read"
+msgstr "Möchte ich lesen"
+
+msgid "Wanted"
+msgstr "Auf der Liste"
+
+msgid "{n} ch."
+msgid_plural "{n} ch."
+msgstr[0] "{n} Kap."
+msgstr[1] "{n} Kap."
+
+msgid "{n} cover ({size} MB)"
+msgid_plural "{n} covers ({size} MB)"
+msgstr[0] "{n} Cover ({size} MB)"
+msgstr[1] "{n} Cover ({size} MB)"
+
+msgid "{n} vol."
+msgid_plural "{n} vol."
+msgstr[0] "{n} Bd."
+msgstr[1] "{n} Bde."
+
+msgid "“If you liked this” and “Readers also like” at the end of a series page: what AniList's and MangaBaka's readers recommend, with covers. Series you have open here; the others on their site."
+msgstr "„Wenn dir das gefallen hat“ und „Leser mögen auch“ am Ende einer Serienseite: was die Leser von AniList und MangaBaka empfehlen, mit Covern. Serien, die du hast, öffnen sich hier, die anderen auf ihrer Website."

@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Recommendations\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A day"
+msgstr "Ден"
+
+msgid "A month"
+msgstr "Месец"
+
+msgid "A week"
+msgstr "Седмица"
+
+msgid "AniList only"
+msgstr "Само AniList"
+
+msgid "Ask again after"
+msgstr "Питай отново след"
+
+msgid "Ask MangaBaka too"
+msgstr "Питай и MangaBaka"
+
+msgid "Connects to api.mangabaka.org for the series it can find there"
+msgstr "Свързва се с api.mangabaka.org за поредиците, които може да намери там"
+
+msgid "Connects to graphql.anilist.co for the series matched on AniList"
+msgstr "Свързва се с graphql.anilist.co за поредиците, свързани с AniList"
+
+msgid "Covers"
+msgstr "Корици"
+
+msgid "Downloads covers from AniList's and MangaBaka's image servers (s4.anilist.co, cdn.mangabaka.dev) and keeps them on the server; with Covers: Loaded from the sites, your browser loads them from there instead"
+msgstr "Изтегля корици от сървърите за изображения на AniList и MangaBaka (s4.anilist.co, cdn.mangabaka.dev) и ги пази на сървъра; с Корици: Зареждани от сайтовете браузърът ви ги зарежда оттам"
+
+msgid "Forget every saved recommendation and cover? They are asked for again when a series page opens."
+msgstr "Да се забравят ли всички запазени препоръки и корици? Ще се поискат отново при отваряне на страница на поредица."
+
+msgid "Forget saved recommendations and covers"
+msgstr "Забрави запазените препоръки и корици"
+
+msgid "From AniList readers' recommendations and MangaBaka's similar series."
+msgstr "От препоръките на читателите в AniList и подобните поредици в MangaBaka."
+
+msgid "From AniList readers' recommendations."
+msgstr "От препоръките на читателите в AniList."
+
+msgid "From MangaBaka's similar series."
+msgstr "От подобните поредици в MangaBaka."
+
+msgid "From what MangaBaka readers of this series also have in their libraries."
+msgstr "От това, което читателите на тази поредица в MangaBaka имат още в библиотеките си."
+
+msgid "How many"
+msgstr "Колко"
+
+msgid "If you liked this"
+msgstr "Ако ви е харесало"
+
+msgid "In each row."
+msgstr "Във всеки ред."
+
+msgid "In your library"
+msgstr "Във вашата библиотека"
+
+msgid "Loaded from the sites"
+msgstr "Зареждани от сайтовете"
+
+msgid "Loading…"
+msgstr "Зареждане…"
+
+msgid "Manga"
+msgstr "Манга"
+
+msgid "MangaBaka"
+msgstr "MangaBaka"
+
+msgid "MangaBaka adds similar series to “If you liked this”, and a “Readers also like” row. It finds a series by its MangaBaka match, or its AniList or MyAnimeList id."
+msgstr "MangaBaka добавя подобни поредици към „Ако ви е харесало“ и ред „Читателите харесват още“. Намира поредицата по съвпадението ѝ в MangaBaka или по нейния номер в AniList или MyAnimeList."
+
+msgid "No cover"
+msgstr "Няма корица"
+
+msgid "Nothing saved yet"
+msgstr "Още нищо не е запазено"
+
+msgid "Readers also like"
+msgstr "Читателите харесват още"
+
+msgid "Recommendations"
+msgstr "Препоръки"
+
+msgid "Saved for {n} series"
+msgid_plural "Saved for {n} series"
+msgstr[0] "Запазено за {n} поредица"
+msgstr[1] "Запазено за {n} поредици"
+
+msgid "Saved on this server"
+msgstr "Запазени на този сървър"
+
+msgid "Saved: downloaded once and kept, so they show offline and your browser only talks to MangaVibe. Loaded from the sites: no disk space, but your browser asks AniList and MangaBaka for every cover."
+msgstr "Запазени: изтеглят се веднъж и се пазят, така че се виждат и офлайн, а браузърът ви говори само с MangaVibe. Зареждани от сайтовете: без място на диска, но браузърът ви пита AniList и MangaBaka за всяка корица."
+
+msgid "Until then a series shows the recommendations it got last time."
+msgstr "Дотогава поредицата показва препоръките, получени последния път."
+
+msgid "Up to 10"
+msgstr "До 10"
+
+msgid "Up to 15"
+msgstr "До 15"
+
+msgid "Up to 25"
+msgstr "До 25"
+
+msgid "Up to 5"
+msgstr "До 5"
+
+msgid "Want to read"
+msgstr "Искам да прочета"
+
+msgid "Wanted"
+msgstr "В списъка"
+
+msgid "{n} ch."
+msgid_plural "{n} ch."
+msgstr[0] "{n} гл."
+msgstr[1] "{n} гл."
+
+msgid "{n} cover ({size} MB)"
+msgid_plural "{n} covers ({size} MB)"
+msgstr[0] "{n} корица ({size} MB)"
+msgstr[1] "{n} корици ({size} MB)"
+
+msgid "{n} vol."
+msgid_plural "{n} vol."
+msgstr[0] "{n} т."
+msgstr[1] "{n} т."
+
+msgid "“If you liked this” and “Readers also like” at the end of a series page: what AniList's and MangaBaka's readers recommend, with covers. Series you have open here; the others on their site."
+msgstr "„Ако ви е харесало“ и „Читателите харесват още“ в края на страницата на поредица: какво препоръчват читателите в AniList и MangaBaka, с корици. Поредиците, които имате, се отварят тук, а другите – на техния сайт."
